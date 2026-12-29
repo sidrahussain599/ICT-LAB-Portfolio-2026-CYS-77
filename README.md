@@ -40,3 +40,5 @@ This repository contains my Applications of ICT lab work and assignments.
 To improve my computer skills and learn new technologies.
 
 **Thank You!**
+
+I successfully cloned my GitHub repository and made a local change.
